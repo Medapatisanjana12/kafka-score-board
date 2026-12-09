@@ -8,5 +8,6 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 COPY producer.py .
+COPY benchmark.py .
 
 CMD ["python", "-u", "producer.py"]
